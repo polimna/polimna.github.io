@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dimas Ibnu Parikesit – Software Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f8fa;--panel:#fff;--ink:#101828;--muted:#586175;--line:#e1e5ec;--accent:#0e7c86;--soft:#e3f2f3;
+--r1:#2f9e77;--r2:#8cb84a;--r3:#e4b73c;--r4:#e07a3a;--r5:#c0392b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1420;--panel:#151e2e;--ink:#eaeff7;--muted:#98a4bb;--line:#26324a;--accent:#4fc1ca;--soft:#12343a}}
+:root[data-theme="dark"]{--bg:#0d1420;--panel:#151e2e;--ink:#eaeff7;--muted:#98a4bb;--line:#26324a;--accent:#4fc1ca;--soft:#12343a}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65;font-size:16px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px;display:grid;grid-template-columns:300px 1fr;gap:72px}
+aside{position:sticky;top:0;align-self:start;padding:72px 0 40px;height:100vh;display:flex;flex-direction:column}
+aside h1{font-size:34px;line-height:1.1;margin:0 0 10px;font-weight:800;letter-spacing:-.025em}
+aside .role{margin:0 0 14px;font-weight:600;color:var(--accent)}
+aside .bio{margin:0 0 28px;color:var(--muted);font-size:15px}
+nav{display:flex;flex-direction:column;gap:2px;margin-bottom:auto}
+nav a{text-decoration:none;color:var(--muted);padding:6px 0 6px 14px;border-left:2px solid var(--line);font-weight:500;font-size:15px}
+nav a:hover{color:var(--ink);border-left-color:var(--accent)}
+.contact{display:flex;flex-direction:column;gap:4px;font-size:14px}
+.contact a{color:var(--muted);text-decoration:none}
+.contact a:hover{color:var(--accent)}
+main{padding:72px 0 96px;min-width:0}
+section{margin-bottom:64px}
+h2{font-size:22px;margin:0 0 22px;font-weight:800;letter-spacing:-.015em;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.feature{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:28px}
+.feature h3{margin:0 0 4px;font-size:22px;letter-spacing:-.01em}
+.meta{color:var(--muted);font-size:14px;margin:0 0 14px}
+.feature p{margin:0 0 18px;max-width:62ch}
+.risk{display:flex;gap:4px;margin:0 0 6px;max-width:420px}
+.risk i{flex:1;height:10px;border-radius:2px}
+.risk-cap{font-size:13px;color:var(--muted);margin:0 0 22px}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:0 0 20px}
+.metrics div{background:var(--panel);padding:12px 14px}
+.metrics b{display:block;font-size:20px;letter-spacing:-.01em}
+.metrics span{font-size:13px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0}
+.tags li{background:var(--soft);color:var(--accent);padding:2px 10px;border-radius:5px;font-size:13px;font-weight:600}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.item{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px}
+.item h3{margin:0 0 2px;font-size:17px}
+.item p{margin:0 0 12px;font-size:15px;color:var(--muted)}
+.job{display:grid;grid-template-columns:150px 1fr;gap:4px 24px;padding:18px 0;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:0;padding-top:0}
+.job time{color:var(--muted);font-size:14px;padding-top:3px}
+.job h3{margin:0;font-size:17px}
+.job .org{color:var(--accent);font-weight:600;font-size:14px;margin:0 0 6px}
+.job p{margin:0;color:var(--muted);font-size:15px}
+.skills{display:grid;grid-template-columns:150px 1fr;gap:12px 24px;font-size:15px}
+.skills dt{font-weight:600}
+.skills dd{margin:0;color:var(--muted)}
+.cert{display:grid;grid-template-columns:150px 1fr;gap:4px 24px;padding:10px 0;border-top:1px solid var(--line);font-size:15px}
+.cert:first-of-type{border-top:0}
+.cert span{color:var(--muted)}
+.metrics em{font-style:normal}
+nav a.on{color:var(--ink);border-left-color:var(--accent);font-weight:600}
+@media (prefers-reduced-motion:no-preference){
+ .js aside>*{opacity:0;transform:translateY(10px);animation:rise .6s cubic-bezier(.2,.7,.2,1) forwards}
+ .js aside>*:nth-child(2){animation-delay:.08s}
+ .js aside>*:nth-child(3){animation-delay:.16s}
+ .js aside>*:nth-child(4){animation-delay:.24s}
+ .js aside>*:nth-child(5){animation-delay:.32s}
+ .js .feature{opacity:0;transform:translateY(14px);animation:rise .7s .25s cubic-bezier(.2,.7,.2,1) forwards}
+ .js .risk i{transform:scaleX(0);transform-origin:left}
+ .risk.in i{animation:grow .5s cubic-bezier(.2,.7,.2,1) forwards}
+ .risk.in i:nth-child(2){animation-delay:.1s}
+ .risk.in i:nth-child(3){animation-delay:.2s}
+ .risk.in i:nth-child(4){animation-delay:.3s}
+ .risk.in i:nth-child(5){animation-delay:.4s}
+ .item{transition:transform .2s ease,border-color .2s ease}
+ .item:hover{transform:translateY(-3px);border-color:var(--accent)}
+ nav a{transition:color .2s ease,border-color .2s ease}
+}
+@keyframes rise{to{opacity:1;transform:none}}
+@keyframes grow{to{transform:scaleX(1)}}
+@media(max-width:860px){
+ nav a.on{border-bottom-color:var(--accent)}
+ .wrap{grid-template-columns:1fr;gap:0}
+ aside{position:static;height:auto;padding:48px 0 8px}
+ nav{flex-direction:row;flex-wrap:wrap;gap:6px 16px;margin:0 0 20px}
+ nav a{border-left:0;padding:2px 0;border-bottom:2px solid var(--line)}
+ main{padding-top:24px}
+ .grid,.metrics{grid-template-columns:1fr 1fr}
+ .job,.skills,.cert{grid-template-columns:1fr}
+}
+@media(max-width:480px){.grid{grid-template-columns:1fr}}
+</style>
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<div class="wrap">
+<aside>
+  <h1>Dimas Ibnu Parikesit</h1>
+  <p class="role">Software Developer</p>
+  <p class="bio">Sarjana Teknik Informatika, Universitas Mercu Buana (IPK 3,71). Membangun aplikasi web dan mobile, dan menguji ketahanannya.</p>
+  <nav aria-label="Navigasi bagian">
+    <a href="#proyek">Proyek</a>
+    <a href="#pengalaman">Pengalaman</a>
+    <a href="#keahlian">Keahlian</a>
+    <a href="#sertifikasi">Sertifikasi</a>
+    <a href="#pendidikan">Pendidikan</a>
+  </nav>
+  <div class="contact">
+    <a href="mailto:dimasibnup19@gmail.com">dimasibnup19@gmail.com</a>
+    <a href="https://github.com/polimna">github.com/polimna</a>
+    <a href="https://www.linkedin.com/in/dimas-ibnu-parikesit-290077221/">LinkedIn</a>
+  </div>
+</aside>
+
+<main>
+<section id="proyek">
+  <h2>Proyek</h2>
+  <article class="feature">
+    <h3>Sistem manajemen piutang Toko Roastea</h3>
+    <p class="meta">Proyek akhir, Jun – Agu 2026. Full-Stack Developer</p>
+    <p>Toko Roastea mencatat piutang pelanggan secara manual. Sistem web ini menggantikannya: piutang dikelompokkan ke lima level risiko oleh mesin rekomendasi berbasis aturan, dan pengingat pembayaran dikirim otomatis lewat WhatsApp tanpa menghambat aplikasi (arsitektur event-driven dengan Laravel Queue). Dasbor dengan grafik interaktif membantu pemilik memantau tagihan.</p>
+    <div class="risk" role="img" aria-label="Lima level risiko piutang, dari rendah ke tinggi"><i style="background:var(--r1)"></i><i style="background:var(--r2)"></i><i style="background:var(--r3)"></i><i style="background:var(--r4)"></i><i style="background:var(--r5)"></i></div>
+    <p class="risk-cap">Lima level risiko piutang, dari rendah ke tinggi</p>
+    <div class="metrics">
+      <div><b><em data-to="720">720</em> ms</b><span>rata-rata respons</span></div>
+      <div><b><em data-to="0">0</em>%</b><span>error pada rule engine</span></div>
+      <div><b><em data-to="100">100</em></b><span>pengguna bersamaan</span></div>
+      <div><b>&lt; 5 mnt</b><span>rekap harian, dari 1,5 jam</span></div>
+    </div>
+    <ul class="tags"><li>Laravel 12</li><li>PostgreSQL</li><li>Laravel Queue</li><li>WhatsApp Gateway API</li><li>Apache JMeter</li></ul>
+  </article>
+
+  <div class="grid">
+    <article class="item">
+      <h3>Dealer Management System</h3>
+      <p class="meta">PT Intikom Berlian Mustika</p>
+      <p>Antarmuka responsif dan modul Master Data (Division, Item Class) dengan Blazor WebAssembly, plus pustaka komponen yang bisa dipakai ulang.</p>
+      <ul class="tags"><li>Blazor WebAssembly</li><li>C#</li></ul>
+    </article>
+    <article class="item">
+      <h3>Medical Records Management</h3>
+      <p class="meta">Project Owner, Des 2024 – Jan 2025</p>
+      <p>Rekam medis elektronik, jadwal dokter, penagihan, hak akses berbasis peran, dan integrasi perangkat IoT.</p>
+      <ul class="tags"><li>Laravel</li><li>Jetstream</li></ul>
+    </article>
+    <article class="item">
+      <h3>Aqua Applications</h3>
+      <p class="meta">Project Owner, Apr – Mei 2024</p>
+      <p>Aplikasi Android untuk pesan dan antar galon air, dengan pemantauan kualitas air real-time dari sensor IoT.</p>
+      <ul class="tags"><li>Java</li><li>Android Studio</li></ul>
+    </article>
+    <article class="item">
+      <h3>Website Posyandu Bougenville</h3>
+      <p class="meta">PKM, Universitas Mercu Buana</p>
+      <p>Website untuk pos pelayanan kesehatan masyarakat, dibuat dalam program Pekan Kreativitas Mahasiswa.</p>
+    </article>
+    <article class="item">
+      <h3>Cosmetic Animation</h3>
+      <p class="meta">Project Owner, Jun – Jul 2024</p>
+      <p>Animasi 3D produk kosmetik dengan rendering real-time dan efek interaktif untuk coba warna virtual.</p>
+      <ul class="tags"><li>UPBGE</li></ul>
+    </article>
+    <article class="item">
+      <h3>Math Game</h3>
+      <p class="meta">Project Owner, Jun – Jul 2024</p>
+      <p>Game edukasi hitung cepat dengan pilihan jenis soal sesuai tingkat kemampuan.</p>
+      <ul class="tags"><li>ZeroBrane Studio</li></ul>
+    </article>
+  </div>
+</section>
+
+<section id="pengalaman">
+  <h2>Pengalaman</h2>
+  <div class="job">
+    <time>Apr 2025 – Apr 2026</time>
+    <div><h3>Developer Intern</h3><p class="org">PT Intikom Berlian Mustika, Jakarta</p>
+    <p>Mengembangkan antarmuka dan modul front-end Dealer Management System dengan Blazor WebAssembly, menghubungkannya dengan API back-end untuk data struk keuangan dan stok, serta menguji beban dengan Apache JMeter untuk memvalidasi skalabilitas.</p></div>
+  </div>
+  <div class="job">
+    <time>Apr 2020 – sekarang</time>
+    <div><h3>Pengajar</h3><p class="org">Majelis Nurul Hikmah, Jakarta</p>
+    <p>Mengajar empat materi kepada lebih dari 32 siswa dengan tingkat kelulusan 85%, dan menjuarai lomba hafalan surah pendek tingkat lokal.</p></div>
+  </div>
+  <div class="job">
+    <time>Jul 2025</time>
+    <div><h3>Peserta pameran PHKM 2025</h3><p class="org">INOTECH 40, Universitas Mercu Buana</p>
+    <p>Memamerkan hasil karya di Pameran Hasil Karya Mahasiswa, Fakultas Ilmu Komputer.</p></div>
+  </div>
+  <div class="job">
+    <time>Jan – Feb 2024</time>
+    <div><h3>Master of Ceremony</h3><p class="org">Persatuan Majelis Al-Mukhlisin, Jakarta</p>
+    <p>Memandu acara dengan 30+ peserta dan bertugas di divisi konsumsi.</p></div>
+  </div>
+</section>
+
+<section id="keahlian">
+  <h2>Keahlian</h2>
+  <dl class="skills">
+    <dt>Bahasa</dt><dd>JavaScript, PHP, C#, Java, Python, HTML, CSS</dd>
+    <dt>Framework</dt><dd>React.js, Laravel (Jetstream), Blazor WebAssembly, Bootstrap</dd>
+    <dt>Alat</dt><dd>Apache JMeter, Git, VS Code, Visual Studio 2022, Android Studio</dd>
+    <dt>Soft skill</dt><dd>Komunikasi, public speaking, kepemimpinan, analisis, pemecahan masalah</dd>
+  </dl>
+</section>
+
+<section id="sertifikasi">
+  <h2>Sertifikasi</h2>
+  
+  <div class="cert"><b>Apr 2026</b><span>SQL (Advanced), SQL (Intermediate), REST API (Intermediate), JavaScript (Basic), HackerRank</span></div>
+  <div class="cert"><b>Apr 2026</b><span>Dasar Pemrograman Web, Pemrograman dengan Java, Pemrograman dengan C, Dicoding</span></div>
+  <div class="cert"><b>Apr 2026</b><span>Software Engineer Intern, HackerRank</span></div>
+  <div class="cert"><b>Okt 2024</b><span>Frontend Developer (React), HackerRank</span></div>
+  <div class="cert"><b>Jul 2023</b><span>CCNAv7: Introduction to Networks, Cisco Networking Academy</span></div>
+</section>
+
+<section id="pendidikan">
+  <h2>Pendidikan</h2>
+  <div class="job">
+    <time>Jul 2022 – Sep 2026</time>
+    <div><h3>S1 Teknik Informatika</h3><p class="org">Universitas Mercu Buana, Jakarta</p><p>IPK 3,71 dari 4,00.</p></div>
+  </div>
+</section>
+</main>
+</div>
+<script>
+(function(){
+var rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+var risk=document.querySelector(".risk");
+function count(el){var to=+el.dataset.to,t0=null;if(rm||!to){el.textContent=to;return}
+ function f(t){if(!t0)t0=t;var p=Math.min((t-t0)/1100,1);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)}
+ el.textContent=0;requestAnimationFrame(f)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;
+ if(e.target===risk)risk.classList.add("in");
+ else e.target.querySelectorAll("[data-to]").forEach(count);
+ io.unobserve(e.target)})},{threshold:.4});
+io.observe(risk);io.observe(document.querySelector(".metrics"));
+var links=[].slice.call(document.querySelectorAll("nav a"));
+var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id)})}})},{rootMargin:"-30% 0px -60% 0px"});
+links.forEach(function(a){var s=document.querySelector(a.getAttribute("href"));if(s)so.observe(s)});
+})();
+</script>
+</body>
+</html>
